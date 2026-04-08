@@ -1,7 +1,24 @@
 Welcome to the DEV-COOLS wiki!
 
-Manuel des langages de programmation reconnu par la suite de commande DEV-COOLS :
+Manuel des langages de programmation reconnu par la suite de commandes DEV-COOLS :
 
 [SPECIFICATIONS DU LANGAGE DE PROGRAMMATION ABAP](https://github.com/gladir/DEV-COOLS/blob/main/DOC/ABAP_SPEC_LANG.txt)
 
 [SPECIFICATIONS DU LANGAGE DE PROGRAMMATION ADA](https://github.com/gladir/DEV-COOLS/blob/main/DOC/ADA_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION ALGOL 58](https://github.com/gladir/DEV-COOLS/blob/main/DOC/ALGOL58_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION ALGOL 60](https://github.com/gladir/DEV-COOLS/blob/main/DOC/ALGOL60_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION ALGOL 68](https://github.com/gladir/DEV-COOLS/blob/main/DOC/ALGOL68_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION AWK](https://github.com/gladir/DEV-COOLS/blob/main/DOC/AWK_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION LUA](https://github.com/gladir/DEV-COOLS/blob/main/DOC/LUA_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION PHP](https://github.com/gladir/DEV-COOLS/blob/main/DOC/PHP_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION RAKU](https://github.com/gladir/DEV-COOLS/blob/main/DOC/RAKU_SPEC_LANG.txt)
+
+[SPECIFICATIONS DU LANGAGE DE PROGRAMMATION SQL SERVER (TRANSACT-SQL)](https://github.com/gladir/DEV-COOLS/blob/main/DOC/SQL_SPEC_LANG.txt)
+
